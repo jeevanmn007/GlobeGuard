@@ -1,7 +1,11 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "The current global intelligence picture indicates a landscape of accelerated technological evolution, particularly within the AI domain, evidenced by Google's cybersecurity advancements and the significant, market-moving leadership transition at Nvidia, which warrants close monitoring despite current stock performance. This rapid tech advancement unfolds against a backdrop of persistent regional instability, as seen with ongoing efforts against organized crime in Haiti, and pervasive long-term climate-related risks, while global tectonic plates demonstrate routine, moderate seismic activity. To secure your position, we advise three immediate actions: first, elevate your digital security protocols to counter sophisticated, AI-driven cyber threats; second, critically reassess your investment portfolio's exposure to the volatile tech sector, especially in light of major leadership changes, ensuring diversified resilience; and third, update and verify your physical emergency preparedness plans and provisions, given the constant potential for localized natural or man-made disruptions.",
+    "strategicPlan": "The global environment is characterized by escalating, interconnected threats: geopolitically, the UN warns of deepening hunger in the Middle East amidst broader calls for crisis preparedness and a burgeoning focus on 'super intelligence' by major powers and tech firms, underscored by Google's cybersecurity advancements. Financially, while key tech sectors like Palantir show significant growth, the abrupt resignation of Nvidia's CEO injects an element of future market uncertainty. Concurrently, heightened physical risks are apparent with a substantial 6.7 magnitude earthquake in Russia and a cluster of significant seismic events near New Zealand, indicating widespread tectonic volatility. To secure assets and physical safety, GlobeGuard directs three urgent actions: first, strategically diversify holdings and fortify critical supply chains against economic and geopolitical shocks; second, immediately review and enhance emergency preparedness protocols for both natural disasters and regional instability, focusing on personnel and physical infrastructure; and third, aggressively upgrade cybersecurity defenses and intelligence gathering capabilities to navigate the rapidly evolving digital landscape and mitigate advanced AI-driven risks.",
     "survival": [
+        {
+            "title": "UN warns hunger will deepen in the Middle East",
+            "link": "https://abcnews.com/International/wireStory/warns-hunger-deepen-middle-east-war-fuel-costs-138477712"
+        },
         {
             "title": "The climate is in crisis \u2014 here\u2019s four things we can do",
             "link": "https://www.nature.com/articles/d41586-026-03760-2"
@@ -13,10 +17,6 @@
         {
             "title": "Headquarters of Haitian gang destroyed, El Salvador's president says",
             "link": "https://www.bbc.co.uk/news/articles/cmvg2xdwnwezo"
-        },
-        {
-            "title": "How a Thanksgiving Crisis Inspired the Invention of Swanson\u2019s TV Dinner (1953)",
-            "link": "https://www.openculture.com/2026/11/how-a-thanksgiving-crisis-inspired-the-invention-of-swansons-tv-dinner-1953.html"
         }
     ],
     "stock": [
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 6.7 - 62 km NNW of Yelizovo, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.5 - 189 km N of Hicks Bay, New Zealand",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.2 - 169 km N of Hicks Bay, New Zealand",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.2 - 93 km W of San Antonio de los Cobres, Argentina",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.1 - 73 km NNW of Ph\u00f4ngsali, Laos",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.8 - 167 km N of Hicks Bay, New Zealand",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1a"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.8 - 183 km SSE of Vilyuchinsk, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udw4"
         }
     ],
-    "seismicSummary": "Multiple M4.8-5.2 earthquakes are hitting globally right now!"
+    "seismicSummary": "A powerful 6.7 earthquake just hit Russia, with multiple 5+ magnitude quakes also striking New Zealand and Argentina."
 }
