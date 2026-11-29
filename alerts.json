@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "The global intelligence landscape is acutely dynamic, characterized by escalating geopolitical and humanitarian crises, notably deepening hunger in the Middle East and ongoing climate impacts, alongside localized efforts to restore order. Financially, the tech sector is undergoing significant shifts with NVIDIA's CEO resignation creating market uncertainty, despite broader enthusiasm for AI-driven solutions and cybersecurity advancements, as evidenced by major tech initiatives and governmental task forces. Simultaneously, geographically dispersed, high-magnitude seismic events underscore persistent physical threats. In response, GlobeGuard directs immediate action: 1) Diversify and fortify investment portfolios, favoring resilience in critical infrastructure, AI-enabling technologies, and robust cybersecurity solutions while preparing for market volatility from leadership transitions. 2) Reassess and enhance physical preparedness protocols for all personnel and assets, including emergency provisions and communication redundancies, given the humanitarian and seismic indicators. 3) Proactively bolster digital defenses against sophisticated cyber threats and information warfare, aligning with the heightened focus on AI and intelligence security.",
+    "strategicPlan": "The current global intelligence landscape presents a critical convergence of escalating geopolitical fragilities, dynamic financial shifts, and persistent physical threats. Geopolitically, the deepening hunger crisis in the Middle East, coupled with a societal trend towards crisis preparedness, signals increasing resource scarcity and potential for unrest, exacerbated by long-term climate impacts. Financially, while key AI and e-commerce tech stocks show robust gains, the significant leadership transition at Nvidia amidst aggressive AI development and increased government oversight introduces market uncertainty. Physically, a notable increase in M5+ seismic activity across critical regions including Indonesia and New Zealand underscores a heightened need for regional preparedness against natural disasters. To navigate this complex environment, GlobeGuard must immediately: 1. Conduct a comprehensive review of critical supply chain resilience, particularly for food and essential resources, given global food insecurity and climate volatility. 2. Re-evaluate and stress-test physical asset security protocols in all seismically active operational zones, ensuring robust emergency response and business continuity plans are current. 3. Enhance intelligence gathering on AI regulatory frameworks and monitor the market dynamics following Nvidia's leadership change to safeguard technological investments and anticipate emerging cybersecurity threats.",
     "survival": [
         {
             "title": "UN warns hunger will deepen in the Middle East",
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 6.7 - 62 km NNW of Yelizovo, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.5 - 189 km N of Hicks Bay, New Zealand",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.4 - 170 km NW of Tobelo, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.3 - central Mid-Atlantic Ridge",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.2 - 171 km NW of Tobelo, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.2 - 169 km N of Hicks Bay, New Zealand",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
         }
     ],
-    "seismicSummary": "A 6.7 magnitude earthquake just struck Yelizovo, Russia, alongside multiple other 5+ quakes worldwide."
+    "seismicSummary": "Urgent: Multiple M5+ earthquakes are striking globally, including two strong quakes near Tobelo, Indonesia!"
 }
