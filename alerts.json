@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "The current global intelligence landscape presents a critical convergence of escalating geopolitical fragilities, dynamic financial shifts, and persistent physical threats. Geopolitically, the deepening hunger crisis in the Middle East, coupled with a societal trend towards crisis preparedness, signals increasing resource scarcity and potential for unrest, exacerbated by long-term climate impacts. Financially, while key AI and e-commerce tech stocks show robust gains, the significant leadership transition at Nvidia amidst aggressive AI development and increased government oversight introduces market uncertainty. Physically, a notable increase in M5+ seismic activity across critical regions including Indonesia and New Zealand underscores a heightened need for regional preparedness against natural disasters. To navigate this complex environment, GlobeGuard must immediately: 1. Conduct a comprehensive review of critical supply chain resilience, particularly for food and essential resources, given global food insecurity and climate volatility. 2. Re-evaluate and stress-test physical asset security protocols in all seismically active operational zones, ensuring robust emergency response and business continuity plans are current. 3. Enhance intelligence gathering on AI regulatory frameworks and monitor the market dynamics following Nvidia's leadership change to safeguard technological investments and anticipate emerging cybersecurity threats.",
+    "strategicPlan": "The global strategic landscape is complex, marked by escalating geopolitical instability evidenced by deepening humanitarian crises and a pervasive trend of crisis preparedness, while the tech sector, particularly AI, continues its dynamic growth amidst leadership transitions and evolving regulatory oversight. Concurrently, a cluster of significant seismic events, including a Magnitude 7.4 earthquake and subsequent strong aftershocks near Attu Station, Alaska, signals an immediate and substantial physical threat, demanding heightened situational awareness for potential cascading effects. To navigate this environment, GlobeGuard directs you to (1) immediately review and diversify investment portfolios, focusing on resilient assets and strategic tech holdings given market dynamics and potential volatility; (2) activate and update all emergency preparedness protocols for seismic and related natural disaster scenarios, ensuring robust communication channels and clear evacuation plans for personnel and assets in vulnerable regions; and (3) fortify critical supply chains and local resource security measures to mitigate the impacts of escalating geopolitical and climate-driven disruptions.",
     "survival": [
         {
             "title": "UN warns hunger will deepen in the Middle East",
@@ -47,35 +47,35 @@
             "link": "https://gizmodo.com/doj-launches-super-intelligence-task-force-because-apparently-were-still-doing-this-2000835957"
         },
         {
-            "title": "Google launches Gemini 4 Carbon with a \u2018significant leap\u2019 in cybersecurity",
-            "link": "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier"
-        },
-        {
             "title": "Jensen Huang Resigns as Nvidia CEO",
             "link": "https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/"
         },
         {
             "title": "AI is the new dating dealbreaker",
             "link": "https://www.theverge.com/ai-artificial-intelligence/1028609/ai-dating-feelings-doomers-singularity"
+        },
+        {
+            "title": "Watch: Would you let Meta's AI agent run parts of your life?",
+            "link": "https://www.bbc.co.uk/news/videos/crz6qgj35yjpo"
         }
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.4 - 170 km NW of Tobelo, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i"
+            "title": "\u26a0\ufe0f Mag 7.4 - 295 km ESE of Attu Station, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.3 - central Mid-Atlantic Ridge",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9"
+            "title": "\u26a0\ufe0f Mag 6 - 287 km ESE of Attu Station, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 171 km NW of Tobelo, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72"
+            "title": "\u26a0\ufe0f Mag 5.6 - 287 km ESE of Attu Station, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 169 km N of Hicks Bay, New Zealand",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
+            "title": "\u26a0\ufe0f Mag 5.4 - 287 km ESE of Attu Station, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg6"
         }
     ],
-    "seismicSummary": "Urgent: Multiple M5+ earthquakes are striking globally, including two strong quakes near Tobelo, Indonesia!"
+    "seismicSummary": "**ALERT: A powerful 7.4 magnitude earthquake, followed by multiple strong aftershocks, has struck near Attu Station, Alaska.**"
 }
