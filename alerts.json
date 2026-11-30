@@ -1,7 +1,11 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "The global strategic landscape is complex, marked by escalating geopolitical instability evidenced by deepening humanitarian crises and a pervasive trend of crisis preparedness, while the tech sector, particularly AI, continues its dynamic growth amidst leadership transitions and evolving regulatory oversight. Concurrently, a cluster of significant seismic events, including a Magnitude 7.4 earthquake and subsequent strong aftershocks near Attu Station, Alaska, signals an immediate and substantial physical threat, demanding heightened situational awareness for potential cascading effects. To navigate this environment, GlobeGuard directs you to (1) immediately review and diversify investment portfolios, focusing on resilient assets and strategic tech holdings given market dynamics and potential volatility; (2) activate and update all emergency preparedness protocols for seismic and related natural disaster scenarios, ensuring robust communication channels and clear evacuation plans for personnel and assets in vulnerable regions; and (3) fortify critical supply chains and local resource security measures to mitigate the impacts of escalating geopolitical and climate-driven disruptions.",
+    "strategicPlan": "The global strategic environment is marked by a complex interplay of immediate and evolving threats, necessitating a proactive stance. Geopolitically, the deepening hunger crisis in the Middle East, fueled by conflict and rising costs, alongside the pervasive climate crisis and a noticeable societal trend towards crisis preparation, indicates escalating humanitarian and systemic vulnerabilities. Financially, the tech sector exhibits significant volatility, with key players like AAPL, MSFT, and PLTR declining, while NVDA's marginal gain is overshadowed by the critical leadership change of Jensen Huang's resignation, introducing substantial uncertainty into a market heavily reliant on AI innovation. Simultaneously, the physical world faces heightened instability, underscored by recent high-magnitude seismic events including a 7.4 and 6.0 near Attu Station, Alaska, and a 6.8 in Mexico, demanding immediate vigilance. To secure assets and physical safety, GlobeGuard must strategically diversify financial portfolios to mitigate tech sector volatility and hedge against broader instability, rigorously audit and fortify critical supply chains to preempt resource scarcity and geopolitical disruption, and immediately review and enhance emergency preparedness protocols, focusing on seismic resilience and general disaster readiness in identified high-risk areas.",
     "survival": [
+        {
+            "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
+            "link": "https://www.businessinsider.com/grandmother-burnout-babysitting-grandkids-boundaries-2026-11"
+        },
         {
             "title": "UN warns hunger will deepen in the Middle East",
             "link": "https://abcnews.com/International/wireStory/warns-hunger-deepen-middle-east-war-fuel-costs-138477712"
@@ -13,31 +17,27 @@
         {
             "title": "Responsible or panicked? Meet the people around the world already preparing for crisis",
             "link": "https://www.bbc.co.uk/news/articles/ckreypn92w49o"
-        },
-        {
-            "title": "Headquarters of Haitian gang destroyed, El Salvador's president says",
-            "link": "https://www.bbc.co.uk/news/articles/cmvg2xdwnwezo"
         }
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $150.49 (0.8%)",
+            "title": "\ud83d\udcb0 NVDA: $152.55 (1.37%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $358.54 (0.83%)",
+            "title": "\ud83d\udcb0 AAPL: $354.0 (-1.27%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $492.85 (0.6%)",
+            "title": "\ud83d\udcb0 MSFT: $487.2 (-1.15%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $172.17 (5.24%)",
+            "title": "\ud83d\udcb0 PLTR: $168.39 (-2.2%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $254.12 (3.96%)",
+            "title": "\ud83d\udcb0 AMZN: $258.74 (1.82%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -65,17 +65,17 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
         },
         {
+            "title": "\u26a0\ufe0f Mag 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 6 - 287 km ESE of Attu Station, Alaska",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.6 - 287 km ESE of Attu Station, Alaska",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.4 - 287 km ESE of Attu Station, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg6"
         }
     ],
-    "seismicSummary": "**ALERT: A powerful 7.4 magnitude earthquake, followed by multiple strong aftershocks, has struck near Attu Station, Alaska.**"
+    "seismicSummary": "**URGENT:** A 7.4 magnitude earthquake just struck Alaska, with a 6.8 in Mexico and other strong quakes reported!"
 }
