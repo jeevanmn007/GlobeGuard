@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "The global strategic environment is marked by a complex interplay of immediate and evolving threats, necessitating a proactive stance. Geopolitically, the deepening hunger crisis in the Middle East, fueled by conflict and rising costs, alongside the pervasive climate crisis and a noticeable societal trend towards crisis preparation, indicates escalating humanitarian and systemic vulnerabilities. Financially, the tech sector exhibits significant volatility, with key players like AAPL, MSFT, and PLTR declining, while NVDA's marginal gain is overshadowed by the critical leadership change of Jensen Huang's resignation, introducing substantial uncertainty into a market heavily reliant on AI innovation. Simultaneously, the physical world faces heightened instability, underscored by recent high-magnitude seismic events including a 7.4 and 6.0 near Attu Station, Alaska, and a 6.8 in Mexico, demanding immediate vigilance. To secure assets and physical safety, GlobeGuard must strategically diversify financial portfolios to mitigate tech sector volatility and hedge against broader instability, rigorously audit and fortify critical supply chains to preempt resource scarcity and geopolitical disruption, and immediately review and enhance emergency preparedness protocols, focusing on seismic resilience and general disaster readiness in identified high-risk areas.",
+    "strategicPlan": "The global intelligence landscape reveals a concurrent escalation of geopolitical, financial-technological, and physical tectonic risks. Deepening hunger in the Middle East signals severe humanitarian and stability concerns, while the surprising resignation of Nvidia CEO Jensen Huang amidst a dynamic AI market, coupled with the DOJ's \"Super Intelligence\" task force, introduces significant economic and strategic uncertainty in the technology sector. Concurrently, a powerful Mag 6.8 earthquake in Mexico, alongside other substantial seismic events, demands immediate attention to physical safety. Therefore, GlobeGuard advises three critical actions: first, prioritize physical safety by reviewing and strengthening emergency preparedness plans, particularly for seismic events in at-risk regions; second, secure financial and digital assets through portfolio diversification in light of tech market volatility and the evolving regulatory landscape around AI, ensuring robust cybersecurity measures; and third, maintain acute strategic vigilance, monitoring geopolitical shifts, the future trajectory of AI governance, and its broader societal and economic impacts.",
     "survival": [
         {
             "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
@@ -15,8 +15,8 @@
             "link": "https://www.nature.com/articles/d41586-026-03760-2"
         },
         {
-            "title": "Responsible or panicked? Meet the people around the world already preparing for crisis",
-            "link": "https://www.bbc.co.uk/news/articles/ckreypn92w49o"
+            "title": "Headquarters of Haitian gang destroyed, El Salvador's president says",
+            "link": "https://www.bbc.co.uk/news/articles/cmvg2xdwnwezo"
         }
     ],
     "stock": [
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 7.4 - 295 km ESE of Attu Station, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 6.8 - 4 km ESE of Nueva Palestina, Mexico",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
         },
         {
-            "title": "\u26a0\ufe0f Mag 6 - 287 km ESE of Attu Station, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
+            "title": "\u26a0\ufe0f Mag 5.2 - 269 km ESE of Attu Station, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.6 - 287 km ESE of Attu Station, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee"
+            "title": "\u26a0\ufe0f Mag 5.2 - 261 km ESE of Attu Station, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehy"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - south of the Fiji Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn"
         }
     ],
-    "seismicSummary": "**URGENT:** A 7.4 magnitude earthquake just struck Alaska, with a 6.8 in Mexico and other strong quakes reported!"
+    "seismicSummary": "\ud83d\udea8 M6.8 earthquake strikes Mexico; multiple other strong quakes reported globally."
 }
