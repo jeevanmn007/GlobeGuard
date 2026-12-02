@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "The global intelligence landscape reveals a concurrent escalation of geopolitical, financial-technological, and physical tectonic risks. Deepening hunger in the Middle East signals severe humanitarian and stability concerns, while the surprising resignation of Nvidia CEO Jensen Huang amidst a dynamic AI market, coupled with the DOJ's \"Super Intelligence\" task force, introduces significant economic and strategic uncertainty in the technology sector. Concurrently, a powerful Mag 6.8 earthquake in Mexico, alongside other substantial seismic events, demands immediate attention to physical safety. Therefore, GlobeGuard advises three critical actions: first, prioritize physical safety by reviewing and strengthening emergency preparedness plans, particularly for seismic events in at-risk regions; second, secure financial and digital assets through portfolio diversification in light of tech market volatility and the evolving regulatory landscape around AI, ensuring robust cybersecurity measures; and third, maintain acute strategic vigilance, monitoring geopolitical shifts, the future trajectory of AI governance, and its broader societal and economic impacts.",
+    "strategicPlan": "**STRATEGIC DIRECTIVE:** GlobeGuard intelligence indicates a complex risk matrix marked by intensifying geopolitical food insecurity in the Middle East, structural disruptions in the tech sector highlighted by Jensen Huang's departure from NVIDIA amid surging volatility in high-cap equities (PLTR up 7.22%, MSFT down 2.41%), and active tectonic instability across the Pacific Rim and Alaska (Mag 5.0\u20135.3 events). To safeguard your operational posture and capital, execute the following directives immediately: first, rebalance your portfolio by hedging against tech-sector volatility and diversifying into defensive, non-correlated assets; second, stockpile essential non-perishable resources and establish robust communication redundancies to mitigate potential regional supply chain shocks and humanitarian crises; and third, review seismic emergency protocols and secure physical infrastructure if operating within or adjacent to active fault zones in Alaska, Vanuatu, or the South Pacific.",
     "survival": [
         {
             "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $152.55 (1.37%)",
+            "title": "\ud83d\udcb0 NVDA: $156.67 (2.7%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $354.0 (-1.27%)",
+            "title": "\ud83d\udcb0 AAPL: $351.19 (-0.79%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $487.2 (-1.15%)",
+            "title": "\ud83d\udcb0 MSFT: $475.46 (-2.41%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $168.39 (-2.2%)",
+            "title": "\ud83d\udcb0 PLTR: $180.55 (7.22%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $258.74 (1.82%)",
+            "title": "\ud83d\udcb0 AMZN: $262.48 (1.45%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 6.8 - 4 km ESE of Nueva Palestina, Mexico",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+            "title": "\u26a0\ufe0f Mag 5.3 - 71 km N of Isangel, Vanuatu",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 269 km ESE of Attu Station, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli"
+            "title": "\u26a0\ufe0f Mag 5.2 - 33 km WSW of Nanwalek, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 261 km ESE of Attu Station, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehy"
+            "title": "\u26a0\ufe0f Mag 5.1 - 264 km WSW of Adak, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf01"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - south of the Fiji Islands",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn"
         }
     ],
-    "seismicSummary": "\ud83d\udea8 M6.8 earthquake strikes Mexico; multiple other strong quakes reported globally."
+    "seismicSummary": "Urgent: Four moderate earthquakes ranging from magnitude 5.0 to 5.3 have just struck regions near Vanuatu, Alaska, and Fiji."
 }
