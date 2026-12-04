@@ -1,6 +1,6 @@
 {
-    "globalThreatLevel": 1,
-    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global stability faces a complex convergence of compounding risks, highlighted by severe market\n corrections led by a 7.71% drop in NVDA and the sudden departure of CEO Jensen Huang, combined with intensifying humanitarian and food security crises across the Middle East, escalating AI regulatory crackdowns via the DOJ's new task force, and heightened tectonic instability underscored by recent magnitude 5.0\u20135.4 seismic events spanning Alaska, the Solomon Islands, Macquarie Island, and Panama. To mitigate exposure across your physical and digital portfolios, immediately rebalance equity holdings to hedge against semiconductor volatility and tech sector turbulence; establish robust emergency communication protocols and secure physical supply caches in regions vulnerable to active seismic fault lines; and audit all digital infrastructure and personal data streams against emerging artificial intelligence compliance mandates to insulate your operations from sudden regulatory shifts.",
+    "globalThreatLevel": 2,
+    "strategicPlan": "Global stability is currently facing a moderate multi-domain threat matrix, highlighted by a significant executive shock in the tech sector with the resignation of NVIDIA's CEO triggering a sharp 7.81% market drop alongside broader equities declines, compounding geopolitical and food security strains in the Middle East, and active tectonic instability marked by a 6.4 magnitude earthquake in the Fiji region and moderate seismic activity across Alaska and the Solomon Islands. To insulate your portfolio and ensure physical readiness, execute the following directives immediately: reallocate tech-heavy holdings to hedge against semiconductor volatility and executive transition risk; establish emergency pantry supplies and financial liquidity to navigate compounding regional supply chain pressures; and secure your immediate physical environment by verifying earthquake preparedness protocols\u2014including securing heavy fixtures and reviewing evacuation routes\u2014given ongoing Pacific-Rim seismic shifts.",
     "survival": [
         {
             "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $138.96 (-7.71%)",
+            "title": "\ud83d\udcb0 NVDA: $138.81 (-7.81%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $347.83 (0.28%)",
+            "title": "\ud83d\udcb0 AAPL: $345.87 (-0.28%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $452.95 (-3.03%)",
+            "title": "\ud83d\udcb0 MSFT: $450.0 (-3.66%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $179.09 (-1.48%)",
+            "title": "\ud83d\udcb0 PLTR: $177.92 (-2.12%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $253.96 (-1.86%)",
+            "title": "\ud83d\udcb0 AMZN: $254.52 (-1.65%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,6 +61,10 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 6.4 - Fiji region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.4 - 121 km S of Unalaska, Alaska",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc"
         },
@@ -71,11 +75,7 @@
         {
             "title": "\u26a0\ufe0f Mag 5.1 - west of Macquarie Island",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5 - 7 km WNW of Tonos\u00ed, Panama",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw"
         }
     ],
-    "seismicSummary": "Act now: Four moderate earthquakes\n ranging from magnitude 5.0 to 5.4 have just struck near Alaska, the Solomon Islands, Macquarie Island, and Panama!"
+    "seismicSummary": "Urgent alert: Four significant earthquakes have just struck, led by a powerful magnitude 6.4 in the Fiji region and strong tremors in Alaska, the Solomon Islands, and near Macquarie Island!"
 }
