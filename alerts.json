@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global stability faces compound pressures, highlighted by intensifying Middle Eastern food insecurity, high-impact regional tectonic activity (\nincluding a M5.6 event near Adak, Alaska, and concurrent seismic clustering in Indonesia), and major macroeconomic volatility driven by structural leadership shifts in the tech sector, notably Jensen Huang stepping down as NVIDIA CEO alongside a 3% dip in NVDA stock. To safeguard your position against these converging risks, implement the following directives immediately: first, hedge high-exposure tech equities and rebalance portfolios toward defensive tech and stable large-caps (MSFT, PLTR) to insulate against semiconductor market correction; second, audit your physical supply lines and establish a localized, 14-day emergency provisions cache to mitigate regional geopolitical and logistical shocks; and third, review structural disaster readiness plans\u2014securing critical infrastructure and communication redundancies\u2014to maintain operational continuity against unpredicted seismic disruptions in active Pacific rim zones.",
+    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global stability reflects a baseline Threat Level 1 status, characterized by compounding systemic vulnerabilities that require immediate vigilance across geopolitical, economic, and physical domains. Macro-level risks include escalating humanitarian food insecurity across the Middle East, structural equity contractions across major tech sectors\u2014compounded by major leadership shifts at Nvidia\u2014and concurrent tectonic activity featuring moderate-to-strong seismic events (Magnitude 5.3\u20135.7) spanning the Aleutian arc in Alaska, Turkey, and Indonesia. To safeguard your physical safety and capital resilience against these overlapping disruptions, execute the following protocols immediately: (1) Diversify your investment portfolios away from over-leveraged tech equities to hedge against sudden executive and sector volatility; (2) Ensure residential and operational supply caches are fully prepped for sudden seismic disruptions, particularly if operating within active fault-line regions; and (3) Monitor regional logistical channels closely in the Middle East to anticipate supply chain bottlenecks stemming from localized humanitarian and fuel crises.",
     "survival": [
         {
             "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
@@ -15,29 +15,29 @@
             "link": "https://www.nature.com/articles/d41586-026-03760-2"
         },
         {
-            "title": "Headquarters of Haitian gang destroyed, El Salvador's president says",
-            "link": "https://www.bbc.co.uk/news/articles/cmvg2xdwnwezo"
+            "title": "Trump administration targets deep-fried foods and sweeteners in school meal plan",
+            "link": "https://www.yahoo.com/news/politics/articles/trump-officials-seek-cut-sugar-212616428.html"
         }
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $151.72 (-3.0%)",
+            "title": "\ud83d\udcb0 NVDA: $150.57 (-0.76%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $350.95 (-0.07%)",
+            "title": "\ud83d\udcb0 AAPL: $346.85 (-1.17%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $476.54 (0.23%)",
+            "title": "\ud83d\udcb0 MSFT: $467.11 (-1.98%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $183.84 (1.82%)",
+            "title": "\ud83d\udcb0 PLTR: $181.77 (-1.13%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $262.47 (-0.0%)",
+            "title": "\ud83d\udcb0 AMZN: $258.78 (-1.41%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.6 - 275 km WSW of Adak, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/attpgujp"
+            "title": "\u26a0\ufe0f Mag 5.7 - 262 km WSW of Adak, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.6 - southeast of Easter Island",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91"
+            "title": "\u26a0\ufe0f Mag 5.4 - 121 km S of Unalaska, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.4 - 192 km NW of Tobelo, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62"
+            "title": "\u26a0\ufe0f Mag 5.4 - 21 km ESE of Tosya, Turkey",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 171 km NW of Tobelo, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf3p"
+            "title": "\u26a0\ufe0f Mag 5.3 - 64 km NNW of Ende, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj"
         }
     ],
-    "seismicSummary": "URGENT: Four strong earthquakes between magnitude 5.2 and 5.6 have just struck Alaska, Easter Island, and Indonesia."
+    "seismicSummary": "URGENT: Four moderate earthquakes ranging from magnitude 5.3 to 5.7 have struck Alaska, Turkey, and Indonesia."
 }
