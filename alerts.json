@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global stability reflects a baseline Threat Level 1 status, characterized by compounding systemic vulnerabilities that require immediate vigilance across geopolitical, economic, and physical domains. Macro-level risks include escalating humanitarian food insecurity across the Middle East, structural equity contractions across major tech sectors\u2014compounded by major leadership shifts at Nvidia\u2014and concurrent tectonic activity featuring moderate-to-strong seismic events (Magnitude 5.3\u20135.7) spanning the Aleutian arc in Alaska, Turkey, and Indonesia. To safeguard your physical safety and capital resilience against these overlapping disruptions, execute the following protocols immediately: (1) Diversify your investment portfolios away from over-leveraged tech equities to hedge against sudden executive and sector volatility; (2) Ensure residential and operational supply caches are fully prepped for sudden seismic disruptions, particularly if operating within active fault-line regions; and (3) Monitor regional logistical channels closely in the Middle East to anticipate supply chain bottlenecks stemming from localized humanitarian and fuel crises.",
+    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global stability faces a complex convergence of compounding risks, highlighted by severe market\n corrections led by a 7.71% drop in NVDA and the sudden departure of CEO Jensen Huang, combined with intensifying humanitarian and food security crises across the Middle East, escalating AI regulatory crackdowns via the DOJ's new task force, and heightened tectonic instability underscored by recent magnitude 5.0\u20135.4 seismic events spanning Alaska, the Solomon Islands, Macquarie Island, and Panama. To mitigate exposure across your physical and digital portfolios, immediately rebalance equity holdings to hedge against semiconductor volatility and tech sector turbulence; establish robust emergency communication protocols and secure physical supply caches in regions vulnerable to active seismic fault lines; and audit all digital infrastructure and personal data streams against emerging artificial intelligence compliance mandates to insulate your operations from sudden regulatory shifts.",
     "survival": [
         {
             "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $150.57 (-0.76%)",
+            "title": "\ud83d\udcb0 NVDA: $138.96 (-7.71%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $346.85 (-1.17%)",
+            "title": "\ud83d\udcb0 AAPL: $347.83 (0.28%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $467.11 (-1.98%)",
+            "title": "\ud83d\udcb0 MSFT: $452.95 (-3.03%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $181.77 (-1.13%)",
+            "title": "\ud83d\udcb0 PLTR: $179.09 (-1.48%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $258.78 (-1.41%)",
+            "title": "\ud83d\udcb0 AMZN: $253.96 (-1.86%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.7 - 262 km WSW of Adak, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.4 - 121 km S of Unalaska, Alaska",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.4 - 21 km ESE of Tosya, Turkey",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
+            "title": "\u26a0\ufe0f Mag 5.3 - 113 km WNW of Lata, Solomon Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.3 - 64 km NNW of Ende, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj"
+            "title": "\u26a0\ufe0f Mag 5.1 - west of Macquarie Island",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - 7 km WNW of Tonos\u00ed, Panama",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw"
         }
     ],
-    "seismicSummary": "URGENT: Four moderate earthquakes ranging from magnitude 5.3 to 5.7 have struck Alaska, Turkey, and Indonesia."
+    "seismicSummary": "Act now: Four moderate earthquakes\n ranging from magnitude 5.0 to 5.4 have just struck near Alaska, the Solomon Islands, Macquarie Island, and Panama!"
 }
