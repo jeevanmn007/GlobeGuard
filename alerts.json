@@ -1,6 +1,6 @@
 {
-    "globalThreatLevel": 2,
-    "strategicPlan": "**STRATEGIC DIRECTIVE:** GlobeGuard intelligence indicates a compound risk environment driven by significant equity pullbacks across major tech holdings\u2014most notably NVIDIA following leadership transitions and regulatory friction highlighted by the DOJ\u2019s new Super Intelligence Task Force\u2014compounded by humanitarian strain in the Middle East and active tectonic volatility, including a 6.4 magnitude seismic event in the Fiji region and associated oceanic tremors. To insulate your portfolio and physical safety against these converging variables, execute the following protocols immediately: (1) Hedge tech sector exposure by reallocating capital into defensive, non-correlated assets to mitigate ongoing market correction volatility; (2) Audit emergency communication trees and secure essential supply lines against potential regional supply chain disruptions or localized infrastructure strain; and (3) Monitor real-time seismic and geopolitical telemetry to avoid travel or operational staging near active tectonic fault lines and high-tension zones.",
+    "globalThreatLevel": 1,
+    "strategicPlan": "**STRATEGIC DIRECTIVE FROM GLOBEGUARD COMMAND:** \n\nGlobal stability faces a complex convergence of macro-technological upheaval and physical tectonic volatility, underscored by Jensen Huang\u2019s resignation shaking semiconductor markets alongside a broader tech sell-off (NVDA -7.81%, MSFT -3.66%), escalating Middle East food insecurity, and a notable Mag 6.1 seismic event on the southern East Pacific Rise accompanied by active Pacific Rim tremors. To insulate your portfolio and physical safety against these overlapping friction points, execute the following protocols immediately: first, rebalance your asset allocation away from high-beta artificial intelligence equities to hedge against ongoing sector corrections and regulatory pressures from the DOJ's new task force; second, establish localized emergency caches and secure shelf-stable supplies to mitigate localized disruptions tied to regional geopolitical food crises; and third, conduct immediate structural and seismic readiness reviews if stationed near active Pacific plate boundaries to safeguard personnel against secondary aftershock propagation.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 6.4 - Fiji region",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 6.1 - southern East Pacific Rise",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - Prince Edward Islands region",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy"
+            "title": "\u26a0\ufe0f Mag 4.9 - 96 km SE of Ozernovskiy, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.9 - 108 km SE of Ozernovskiy, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa"
+            "title": "\u26a0\ufe0f Mag 4.9 - 77 km ESE of Pangai, Tonga",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.8 - south of the Kermadec Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5"
         }
     ],
-    "seismicSummary": "URGENT: Four significant earthquakes have just struck globally, ranging from a powerful magnitude 6.4 in the Fiji region to magnitude 4.9 in Russia."
+    "seismicSummary": "Urgent: Four earthquakes have struck globally, led by a strong magnitude 6.1 on the East Pacific Rise alongside tremors in Russia, Tonga, and the Kermadec Islands."
 }
