@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 2,
-    "strategicPlan": "Global stability is currently facing a moderate multi-domain threat matrix, highlighted by a significant executive shock in the tech sector with the resignation of NVIDIA's CEO triggering a sharp 7.81% market drop alongside broader equities declines, compounding geopolitical and food security strains in the Middle East, and active tectonic instability marked by a 6.4 magnitude earthquake in the Fiji region and moderate seismic activity across Alaska and the Solomon Islands. To insulate your portfolio and ensure physical readiness, execute the following directives immediately: reallocate tech-heavy holdings to hedge against semiconductor volatility and executive transition risk; establish emergency pantry supplies and financial liquidity to navigate compounding regional supply chain pressures; and secure your immediate physical environment by verifying earthquake preparedness protocols\u2014including securing heavy fixtures and reviewing evacuation routes\u2014given ongoing Pacific-Rim seismic shifts.",
+    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE: SITUATION LEVEL 2**\n\nGlobal stability is currently experiencing a high-velocity confluence of structural shocks, highlighted by major equity contractions led by a 7.81% drop in NVDA alongside executive departures, compounding regional food security crises in the Middle East, escalating AI regulatory initiatives, and concurrent high-magnitude seismic events across the Pacific Rim\u2014including a 6.4 tremor in the Fiji region and a 6.1 in the southern East Pacific Rise. To safeguard your position against these cascading macroeconomic, technological, and geological volatilities, execute the following directives immediately: first, rebalance your portfolio by hedging tech-sector exposure and liquidating over-leveraged tech assets to insulate against market correction panic; second, audit and reinforce your physical supply chains and emergency pantry stocks to mitigate localized impacts from ongoing regional food and inflation crises; and third, verify that your structural safety protocols and communication redundancies are fully operational in the event that Pacific Rim seismic activity triggers localized infrastructure disruptions.",
     "survival": [
         {
             "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
@@ -65,8 +65,8 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.4 - 121 km S of Unalaska, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc"
+            "title": "\u26a0\ufe0f Mag 6.1 - southern East Pacific Rise",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.3 - 113 km WNW of Lata, Solomon Islands",
@@ -77,5 +77,5 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli"
         }
     ],
-    "seismicSummary": "Urgent alert: Four significant earthquakes have just struck, led by a powerful magnitude 6.4 in the Fiji region and strong tremors in Alaska, the Solomon Islands, and near Macquarie Island!"
+    "seismicSummary": "Urgent alert: Four significant earthquakes, ranging from magnitude 5.1 to 6.4, have just struck the Fiji region, East Pacific Rise, Solomon Islands, and Macquarie Island."
 }
