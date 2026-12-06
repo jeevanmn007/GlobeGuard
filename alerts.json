@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global indicators reflect a moderate risk posture driven by significant tech sector volatility\u2014highlighted by a 7.81% drop in NVDA following leadership changes and the launch of a DOJ 'Super Intelligence' Task Force\u2014alongside mounting humanitarian crises in the Middle East and active tectonic instability, notably a M5.6 seismic event near Bangkalan, Indonesia. To safeguard your portfolio and physical security, immediately rebalance your equity exposure away from over-leveraged artificial intelligence assets to hedge against ongoing tech sector correction; establish a localized emergency preparedness plan and supply cache in seismically active Indo-Pacific zones; and monitor regional logistics corridors closely as compounding fuel costs and food insecurity threaten supply chain stability across vulnerable Middle Eastern and Southeast Asian markets.",
+    "strategicPlan": "**STRATEGIC DIRECTIVE:** GlobeGuard assesses a converging matrix of systemic vulnerabilities across financial, geopolitical, and physical domains, highlighted by a sharp 7.81% contraction in NVDA following executive leadership shifts, escalating humanitarian and hunger crises in the Middle East, and active tectonic instability marked by concurrent M5.5+ seismic events across Indonesia and the South Pacific. To insulate your position against these compounding disruptions, immediately rebalance your equity portfolio to mitigate heavy tech-sector exposure and hedge against semiconductor volatility; stockpile localized non-perishable resources and establish robust communication redundancies to safeguard against regional supply chain and geopolitical shocks; and finally, audit your immediate physical infrastructure against seismic risk if operating within or adjacent to the Pacific Ring of Fire.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 5.6 - D'Entrecasteaux Islands region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.6 - 108 km NNE of Bangkalan, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.9 - 96 km SE of Ozernovskiy, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa"
+            "title": "\u26a0\ufe0f Mag 5.2 - 249 km ESE of Tadine, New Caledonia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.8 - south of the Kermadec Islands",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.8 - 237 km SSE of Sarangani, Philippines",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6"
+            "title": "\u26a0\ufe0f Mag 4.9 - D'Entrecasteaux Islands region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3i"
         }
     ],
-    "seismicSummary": "Urgent: Four moderate earthquakes have struck globally, led by a magnitude 5.6 tremor north of Bangkalan, Indonesia."
+    "seismicSummary": "Urgent: Four moderate earthquakes ranging from magnitude 4.9 to 5.6 have struck the D'Entrecasteaux Islands, Indonesia, and New Caledonia regions."
 }
