@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**STRATEGIC DIRECTIVE FROM GLOBEGUARD COMMAND:** \n\nGlobal stability faces a complex convergence of macro-technological upheaval and physical tectonic volatility, underscored by Jensen Huang\u2019s resignation shaking semiconductor markets alongside a broader tech sell-off (NVDA -7.81%, MSFT -3.66%), escalating Middle East food insecurity, and a notable Mag 6.1 seismic event on the southern East Pacific Rise accompanied by active Pacific Rim tremors. To insulate your portfolio and physical safety against these overlapping friction points, execute the following protocols immediately: first, rebalance your asset allocation away from high-beta artificial intelligence equities to hedge against ongoing sector corrections and regulatory pressures from the DOJ's new task force; second, establish localized emergency caches and secure shelf-stable supplies to mitigate localized disruptions tied to regional geopolitical food crises; and third, conduct immediate structural and seismic readiness reviews if stationed near active Pacific plate boundaries to safeguard personnel against secondary aftershock propagation.",
+    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global indicators reflect a moderate risk posture driven by significant tech sector volatility\u2014highlighted by a 7.81% drop in NVDA following leadership changes and the launch of a DOJ 'Super Intelligence' Task Force\u2014alongside mounting humanitarian crises in the Middle East and active tectonic instability, notably a M5.6 seismic event near Bangkalan, Indonesia. To safeguard your portfolio and physical security, immediately rebalance your equity exposure away from over-leveraged artificial intelligence assets to hedge against ongoing tech sector correction; establish a localized emergency preparedness plan and supply cache in seismically active Indo-Pacific zones; and monitor regional logistics corridors closely as compounding fuel costs and food insecurity threaten supply chain stability across vulnerable Middle Eastern and Southeast Asian markets.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 6.1 - southern East Pacific Rise",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
+            "title": "\u26a0\ufe0f Mag 5.6 - 108 km NNE of Bangkalan, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q"
         },
         {
             "title": "\u26a0\ufe0f Mag 4.9 - 96 km SE of Ozernovskiy, Russia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.9 - 77 km ESE of Pangai, Tonga",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 4.8 - south of the Kermadec Islands",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.8 - 237 km SSE of Sarangani, Philippines",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6"
         }
     ],
-    "seismicSummary": "Urgent: Four earthquakes have struck globally, led by a strong magnitude 6.1 on the East Pacific Rise alongside tremors in Russia, Tonga, and the Kermadec Islands."
+    "seismicSummary": "Urgent: Four moderate earthquakes have struck globally, led by a magnitude 5.6 tremor north of Bangkalan, Indonesia."
 }
