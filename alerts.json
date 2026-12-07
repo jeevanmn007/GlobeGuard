@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global intelligence indicates a compounding crisis marked by severe tech sector volatility\u2014highlighted by a sharp 7.81% drop in NVDA following leadership transition news alongside broader market pullbacks\u2014coupled with escalating humanitarian food security risks in the Middle East and active tectonic instability evidenced by multiple magnitude 5.2 to 5.6 earthquakes across Indonesia and the South Pacific. To mitigate exposure to these simultaneous financial, geopolitical, and physical threats, clients must immediately rebalance portfolios away from high-beta tech equities to hedge against ongoing market corrections, stockpile non-perishable emergency provisions and secure critical supply lines against widening regional shortages, and review local seismic emergency protocols if operating near active Pacific Ring of Fire zones.",
+    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global indicators reveal a volatile convergence of high-level geopolitical and financial instability, highlighted by escalating food security crises across the Middle East, a sharp tech sector correction\u2014compounded by leadership disruption at Nvidia\u2014and concurrent moderate-to-strong seismic activity across the Pacific Ring of Fire (including tremors in Indonesia, Guatemala, and the South Pacific). To safeguard your position, execute the following protocols immediately: diversify liquid assets away from overextended tech equities to hedge against ongoing market corrections; stockpile non-perishable provisions and secure supply chain contingencies against widening regional resource scarcity; and review regional disaster preparedness plans, ensuring secure communication channels and structural hardening in seismically active zones.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -43,10 +43,6 @@
     ],
     "trend": [
         {
-            "title": "DOJ Launches \u2018Super Intelligence\u2019 Task Force Because Apparently We\u2019re Still Doing This",
-            "link": "https://gizmodo.com/doj-launches-super-intelligence-task-force-because-apparently-were-still-doing-this-2000835957"
-        },
-        {
             "title": "Jensen Huang Resigns as Nvidia CEO",
             "link": "https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/"
         },
@@ -57,6 +53,10 @@
         {
             "title": "Watch: Would you let Meta's AI agent run parts of your life?",
             "link": "https://www.bbc.co.uk/news/videos/crz6qgj35yjpo"
+        },
+        {
+            "title": "Trump's accounts traded Nvidia shares 44 times this year, records show",
+            "link": "https://www.bbc.co.uk/news/articles/cq772vk664yvo"
         }
     ],
     "seismic": [
@@ -65,17 +65,17 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.6 - 108 km NNE of Bangkalan, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.3 - 71 km NW of Baa, Indonesia",
+            "title": "\u26a0\ufe0f Mag 5.2 - 57 km NW of Baa, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.2 - 249 km ESE of Tadine, New Caledonia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - 6 km WNW of Santa Ana Huista, Guatemala",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
         }
     ],
-    "seismicSummary": "URGENT: Four moderate earthquakes ranging from magnitude 5.2 to 5.6 have just struck the D'Entrecasteaux Islands, Indonesia, and New Caledonia regions!"
+    "seismicSummary": "Urgent: Four moderate earthquakes ranging from magnitude 5.0 to 5.6 have just struck the D'Entrecasteaux Islands, Indonesia, New Caledonia, and Guatemala."
 }
