@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global indicators reveal a volatile convergence of high-level geopolitical and financial instability, highlighted by escalating food security crises across the Middle East, a sharp tech sector correction\u2014compounded by leadership disruption at Nvidia\u2014and concurrent moderate-to-strong seismic activity across the Pacific Ring of Fire (including tremors in Indonesia, Guatemala, and the South Pacific). To safeguard your position, execute the following protocols immediately: diversify liquid assets away from overextended tech equities to hedge against ongoing market corrections; stockpile non-perishable provisions and secure supply chain contingencies against widening regional resource scarcity; and review regional disaster preparedness plans, ensuring secure communication channels and structural hardening in seismically active zones.",
+    "strategicPlan": "GlobeGuard assessment indicates a moderately elevated global risk posture, driven by simultaneous disruptions across key geopolitical, financial, and tectonic sectors: localized food insecurity compounding in the Middle East, a sharp 5.72% valuation drop in NVIDIA alongside executive leadership changes and heightened political trading scrutiny, and moderate seismic activity registering magnitude 4.9 to 5 tremors across the Pacific Rim (Chile, Guatemala, Vanuatu, and Fiji). To mitigate these converging vulnerabilities, secure your physical safety and financial assets immediately by executing the following protocols: first, diversify your liquid portfolio away from high-volatility semiconductor equities to buffer against sector-wide leadership and market shocks; second, review and update local emergency supply caches and structural readiness protocols if you operate within or maintain assets near active seismic zones in the Pacific Ring of Fire; and third, secure non-perishable resource lines and monitor regional supply chain degradations closely to insulate your operations from expanding Middle Eastern humanitarian and economic headwinds.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $138.81 (-7.81%)",
+            "title": "\ud83d\udcb0 NVDA: $130.87 (-5.72%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $345.87 (-0.28%)",
+            "title": "\ud83d\udcb0 AAPL: $349.46 (1.04%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $450.0 (-3.66%)",
+            "title": "\ud83d\udcb0 MSFT: $458.57 (1.9%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $177.92 (-2.12%)",
+            "title": "\ud83d\udcb0 PLTR: $177.56 (-0.2%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $254.52 (-1.65%)",
+            "title": "\ud83d\udcb0 AMZN: $255.26 (0.29%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.6 - D'Entrecasteaux Islands region",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.2 - 57 km NW of Baa, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.2 - 249 km ESE of Tadine, New Caledonia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n"
+            "title": "\u26a0\ufe0f Mag 5 - 133 km ENE of Diego de Almagro, Chile",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - 6 km WNW of Santa Ana Huista, Guatemala",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.9 - 180 km NW of Port-Olry, Vanuatu",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.9 - 249 km E of Levuka, Fiji",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h"
         }
     ],
-    "seismicSummary": "Urgent: Four moderate earthquakes ranging from magnitude 5.0 to 5.6 have just struck the D'Entrecasteaux Islands, Indonesia, New Caledonia, and Guatemala."
+    "seismicSummary": "Urgent seismic activity: four moderate earthquakes ranging from magnitude 4.9 to 5.0 have struck Chile, Guatemala, Vanuatu, and Fiji."
 }
