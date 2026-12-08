@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**STRATEGIC DIRECTIVE:** GlobeGuard intelligence indicates a low-level baseline threat environment complicated by concurrent regional flashpoints: intensifying humanitarian and food security crises in the Middle East, structural tech sector volatility\u2014highlighted by a sharp 5.72% drop in NVDA following leadership transition reports\u2014and active tectonic adjustments across the Pacific Rim, marked by multiple magnitude 5 seismic events in Papua New Guinea, Tonga, Indonesia, and Chile. To safeguard your capital and physical security, immediately rebalance your equity exposure to hedge against high-beta tech corrections while capitalizing on defensive assets; audit your operational supply chains and personal continuity plans against localized economic and inflationary fallout in volatile regions; and maintain strict geographical situational awareness if operating near the Pacific Ring of Fire, ensuring emergency communication protocols and structural hardening are up to date.",
+    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global intelligence indicates a compounding risk environment, highlighted by acute geopolitical instability driving Middle Eastern food security crises, significant tectonic activity along the Ring of Fire (including magnitude 5.0 earthquakes in Papua New Guinea, Tonga, and Indonesia), and major macroeconomic volatility driven by structural leadership shifts in the tech sector. To safeguard your physical safety and portfolio resilience against these converging pressures, execute the following three directives immediately: diversify your asset allocation away from high-concentration tech equities\u2014such as NVIDIA amid ongoing executive transitions\u2014into defensive holdings; stockpile non-perishable provisions and liquid assets to hedge against regional supply chain disruptions; and finally, if you reside or operate within seismic zones in the Asia-Pacific region, immediately review structural earthquake protocols, secure heavy indoor fixtures, and verify your emergency communication channels.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $130.87 (-5.72%)",
+            "title": "\ud83d\udcb0 NVDA: $130.78 (-0.07%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $349.46 (1.04%)",
+            "title": "\ud83d\udcb0 AAPL: $353.12 (1.05%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $458.57 (1.9%)",
+            "title": "\ud83d\udcb0 MSFT: $476.82 (3.98%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $177.56 (-0.2%)",
+            "title": "\ud83d\udcb0 PLTR: $184.75 (4.05%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $255.26 (0.29%)",
+            "title": "\ud83d\udcb0 AMZN: $260.28 (1.97%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -47,16 +47,16 @@
             "link": "https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/"
         },
         {
-            "title": "AI is the new dating dealbreaker",
-            "link": "https://www.theverge.com/ai-artificial-intelligence/1028609/ai-dating-feelings-doomers-singularity"
-        },
-        {
             "title": "Watch: Would you let Meta's AI agent run parts of your life?",
             "link": "https://www.bbc.co.uk/news/videos/crz6qgj35yjpo"
         },
         {
             "title": "Trump's accounts traded Nvidia shares 44 times this year, records show",
             "link": "https://www.bbc.co.uk/news/articles/cq772vk664yvo"
+        },
+        {
+            "title": "I let an AI agent organise my life and it became weirdly protective of me",
+            "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo"
         }
     ],
     "seismic": [
@@ -73,9 +73,9 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - 133 km ENE of Diego de Almagro, Chile",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
+            "title": "\u26a0\ufe0f Mag 4.9 - 175 km NE of Lospalos, Timor Leste",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw"
         }
     ],
-    "seismicSummary": "Urgent: Four separate magnitude 5 earthquakes have just struck near Papua New Guinea, Tonga, Indonesia, and Chile."
+    "seismicSummary": "Act now: Four moderate earthquakes, ranging from magnitude 4.9 to 5, have struck Papua New Guinea, Tonga, Indonesia, and Timor Leste."
 }
