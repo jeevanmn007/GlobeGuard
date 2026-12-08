@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "GlobeGuard assessment indicates a moderately elevated global risk posture, driven by simultaneous disruptions across key geopolitical, financial, and tectonic sectors: localized food insecurity compounding in the Middle East, a sharp 5.72% valuation drop in NVIDIA alongside executive leadership changes and heightened political trading scrutiny, and moderate seismic activity registering magnitude 4.9 to 5 tremors across the Pacific Rim (Chile, Guatemala, Vanuatu, and Fiji). To mitigate these converging vulnerabilities, secure your physical safety and financial assets immediately by executing the following protocols: first, diversify your liquid portfolio away from high-volatility semiconductor equities to buffer against sector-wide leadership and market shocks; second, review and update local emergency supply caches and structural readiness protocols if you operate within or maintain assets near active seismic zones in the Pacific Ring of Fire; and third, secure non-perishable resource lines and monitor regional supply chain degradations closely to insulate your operations from expanding Middle Eastern humanitarian and economic headwinds.",
+    "strategicPlan": "**STRATEGIC DIRECTIVE:** GlobeGuard intelligence indicates a low-level baseline threat environment complicated by concurrent regional flashpoints: intensifying humanitarian and food security crises in the Middle East, structural tech sector volatility\u2014highlighted by a sharp 5.72% drop in NVDA following leadership transition reports\u2014and active tectonic adjustments across the Pacific Rim, marked by multiple magnitude 5 seismic events in Papua New Guinea, Tonga, Indonesia, and Chile. To safeguard your capital and physical security, immediately rebalance your equity exposure to hedge against high-beta tech corrections while capitalizing on defensive assets; audit your operational supply chains and personal continuity plans against localized economic and inflationary fallout in volatile regions; and maintain strict geographical situational awareness if operating near the Pacific Ring of Fire, ensuring emergency communication protocols and structural hardening are up to date.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 5 - 120 km SSW of Kokopo, Papua New Guinea",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - 180 km SE of Hihifo, Tonga",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - 18 km NNE of Labuan Lombok, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5 - 133 km ENE of Diego de Almagro, Chile",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5 - 6 km WNW of Santa Ana Huista, Guatemala",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.9 - 180 km NW of Port-Olry, Vanuatu",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.9 - 249 km E of Levuka, Fiji",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h"
         }
     ],
-    "seismicSummary": "Urgent seismic activity: four moderate earthquakes ranging from magnitude 4.9 to 5.0 have struck Chile, Guatemala, Vanuatu, and Fiji."
+    "seismicSummary": "Urgent: Four separate magnitude 5 earthquakes have just struck near Papua New Guinea, Tonga, Indonesia, and Chile."
 }
