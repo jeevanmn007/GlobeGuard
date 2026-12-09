@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**GLOBEGUARD STRATEGIC DIRECTIVE:** Current global intelligence indicates a compounding risk environment, highlighted by acute geopolitical instability driving Middle Eastern food security crises, significant tectonic activity along the Ring of Fire (including magnitude 5.0 earthquakes in Papua New Guinea, Tonga, and Indonesia), and major macroeconomic volatility driven by structural leadership shifts in the tech sector. To safeguard your physical safety and portfolio resilience against these converging pressures, execute the following three directives immediately: diversify your asset allocation away from high-concentration tech equities\u2014such as NVIDIA amid ongoing executive transitions\u2014into defensive holdings; stockpile non-perishable provisions and liquid assets to hedge against regional supply chain disruptions; and finally, if you reside or operate within seismic zones in the Asia-Pacific region, immediately review structural earthquake protocols, secure heavy indoor fixtures, and verify your emergency communication channels.",
+    "strategicPlan": "**STRATEGIC DIRECTIVE:** GlobeGuard intelligence indicates a complex risk environment characterized by compounding humanitarian crises in the Middle East, intensifying climate disruptions, and simultaneous tectonic activity\u2014highlighted by recent moderate-to-strong seismic events across Alaska, Timor Leste, the Carlsberg Ridge, and Venezuela\u2014alongside severe market volatility driven by major leadership and regulatory developments in the tech sector. To safeguard your physical safety and financial posture against these converging geopolitical, geological, and economic vectors, execute the following directives immediately: first, reallocate liquidity away from overexposed artificial intelligence equities and into diversified tech leaders (such as MSFT and AAPL) to hedge against sector-specific leadership shocks; second, audit your physical supply lines and establish a secure, localized emergency cache to insulate against widening regional food insecurities and climate-driven supply disruptions; and third, review and reinforce structural safety measures at primary operational bases near active seismic corridors to mitigate immediate tectonic vulnerabilities.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $130.78 (-0.07%)",
+            "title": "\ud83d\udcb0 NVDA: $129.86 (-0.77%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $353.12 (1.05%)",
+            "title": "\ud83d\udcb0 AAPL: $354.05 (1.31%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $476.82 (3.98%)",
+            "title": "\ud83d\udcb0 MSFT: $476.88 (3.99%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $184.75 (4.05%)",
+            "title": "\ud83d\udcb0 PLTR: $184.42 (3.86%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $260.28 (1.97%)",
+            "title": "\ud83d\udcb0 AMZN: $259.43 (1.63%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5 - 120 km SSW of Kokopo, Papua New Guinea",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5 - 180 km SE of Hihifo, Tonga",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5 - 18 km NNE of Labuan Lombok, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww"
+            "title": "\u26a0\ufe0f Mag 5.4 - 270 km SE of Attu Station, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w"
         },
         {
             "title": "\u26a0\ufe0f Mag 4.9 - 175 km NE of Lospalos, Timor Leste",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.7 - Carlsberg Ridge",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.6 - 42 km NNW of G\u00fciria, Venezuela",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u"
         }
     ],
-    "seismicSummary": "Act now: Four moderate earthquakes, ranging from magnitude 4.9 to 5, have struck Papua New Guinea, Tonga, Indonesia, and Timor Leste."
+    "seismicSummary": "Act now: Four moderate earthquakes ranging from magnitude 4.6 to 5.4 have just struck Alaska, Timor Leste, the Carlsberg Ridge, and Venezuela."
 }
