@@ -1,6 +1,6 @@
 {
     "globalThreatLevel": 1,
-    "strategicPlan": "**STRATEGIC DIRECTIVE:** GlobeGuard intelligence indicates a complex risk convergence, highlighted by broad market contractions across major tech equities (NVDA down 5.46% amid executive transition risks), deepening humanitarian and food security crises in the Middle East, and active tectonic instability marked by magnitude 4.9 to 5.1 seismic events across the Pacific Rim (Indonesia, Papua New Guinea, Ecuador, and Alaska). To mitigate these multidimensional exposures, you must immediately execute the following protocols: (1) rebalance tech-heavy portfolios and hedge against acute market volatility stemming from leadership and political trading disclosures; (2) stockpile critical non-perishable provisions and audit regional supply chain vulnerabilities to insulate against compounding Middle Eastern supply disruptions and inflationary spikes; and (3) verify immediate physical infrastructure resilience, ensuring emergency go-bags and structural hardening are up to date given the heightened Pacific Ring of Fire seismic activity.",
+    "strategicPlan": "AI systems offline. Proceed with caution.",
     "survival": [
         {
             "title": "Uncrustables Is the Nvidia of Snacks",
@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $125.57 (-5.46%)",
+            "title": "\ud83d\udcb0 NVDA: $128.05 (1.98%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $341.43 (-3.08%)",
+            "title": "\ud83d\udcb0 AAPL: $339.95 (-0.43%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $441.6 (-3.56%)",
+            "title": "\ud83d\udcb0 MSFT: $440.63 (-0.22%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $180.87 (-4.0%)",
+            "title": "\ud83d\udcb0 PLTR: $180.34 (-0.29%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $249.89 (-2.97%)",
+            "title": "\ud83d\udcb0 AMZN: $252.56 (1.07%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,21 +61,21 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.1 - Pulau Pulau Tanimbar, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj"
+            "title": "\u26a0\ufe0f Mag 5.2 - 8 km NNW of Minto, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - 81 km S of Panguna, Papua New Guinea",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic"
+            "title": "\u26a0\ufe0f Mag 5.1 - 238 km W of Adak, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.9 - 110 km E of Gualaquiza, Ecuador",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr"
+            "title": "\u26a0\ufe0f Mag 5 - 104 km E of Tomioka, Japan",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.9 - 269 km ESE of Attu Station, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7"
+            "title": "\u26a0\ufe0f Mag 5 - 77 km ENE of Mutsu, Japan",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld"
         }
     ],
-    "seismicSummary": "Urgent: Four moderate earthquakes ranging from magnitude 4.9 to 5.1 have just struck near Indonesia, Papua New Guinea, Ecuador, and Alaska!"
+    "seismicSummary": "Analyzing tectonic data..."
 }
