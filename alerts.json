@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $128.05 (1.98%)",
+            "title": "\ud83d\udcb0 NVDA: $127.53 (1.56%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $339.95 (-0.43%)",
+            "title": "\ud83d\udcb0 AAPL: $338.65 (-0.81%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $440.63 (-0.22%)",
+            "title": "\ud83d\udcb0 MSFT: $439.91 (-0.38%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $180.34 (-0.29%)",
+            "title": "\ud83d\udcb0 PLTR: $179.83 (-0.57%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $252.56 (1.07%)",
+            "title": "\ud83d\udcb0 AMZN: $252.39 (1.0%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,12 +61,12 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 8 km NNW of Minto, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.1 - 238 km W of Adak, Alaska",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - 178 km NW of Tobelo, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - 104 km E of Tomioka, Japan",
