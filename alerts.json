@@ -43,10 +43,6 @@
     ],
     "trend": [
         {
-            "title": "Jensen Huang Resigns as Nvidia CEO",
-            "link": "https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/"
-        },
-        {
             "title": "Watch: Would you let Meta's AI agent run parts of your life?",
             "link": "https://www.bbc.co.uk/news/videos/crz6qgj35yjpo"
         },
@@ -57,24 +53,28 @@
         {
             "title": "I let an AI agent organise my life and it became weirdly protective of me",
             "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo"
+        },
+        {
+            "title": "Whoop launched a social network where every user has a \u2018verified heartbeat\u2019",
+            "link": "https://www.theverge.com/gadgets/1032630/whoop-humans-social-network"
         }
     ],
     "seismic": [
-        {
-            "title": "\u26a0\ufe0f Mag 5.4 - 199 km NW of Tobelo, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua"
-        },
         {
             "title": "\u26a0\ufe0f Mag 5.3 - south of the Fiji Islands",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 129 km ENE of Moc\u00edmboa, Mozambique",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9"
+            "title": "\u26a0\ufe0f Mag 5.1 - 15 km SW of Lata, Solomon Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.1 - Reykjanes Ridge",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur"
+            "title": "\u26a0\ufe0f Mag 5 - 212 km ESE of Yigo Village, Guam",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - Mariana Islands region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
