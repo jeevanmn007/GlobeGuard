@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.1 - 238 km W of Adak, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg"
+            "title": "\u26a0\ufe0f Mag 5.4 - 199 km NW of Tobelo, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - 178 km NW of Tobelo, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0"
+            "title": "\u26a0\ufe0f Mag 5.3 - south of the Fiji Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - 104 km E of Tomioka, Japan",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly"
+            "title": "\u26a0\ufe0f Mag 5.2 - 129 km ENE of Moc\u00edmboa, Mozambique",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - 77 km ENE of Mutsu, Japan",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld"
+            "title": "\u26a0\ufe0f Mag 5.1 - Reykjanes Ridge",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
