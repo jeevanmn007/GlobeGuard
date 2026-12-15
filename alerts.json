@@ -3,6 +3,10 @@
     "strategicPlan": "AI systems offline. Proceed with caution.",
     "survival": [
         {
+            "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+            "link": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/"
+        },
+        {
             "title": "Uncrustables Is the Nvidia of Snacks",
             "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/"
         },
@@ -13,31 +17,27 @@
         {
             "title": "UN warns hunger will deepen in the Middle East",
             "link": "https://abcnews.com/International/wireStory/warns-hunger-deepen-middle-east-war-fuel-costs-138477712"
-        },
-        {
-            "title": "The climate is in crisis \u2014 here\u2019s four things we can do",
-            "link": "https://www.nature.com/articles/d41586-026-03760-2"
         }
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $127.53 (1.56%)",
+            "title": "\ud83d\udcb0 NVDA: $123.62 (-3.07%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $338.65 (-0.81%)",
+            "title": "\ud83d\udcb0 AAPL: $332.67 (-1.77%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $439.91 (-0.38%)",
+            "title": "\ud83d\udcb0 MSFT: $428.19 (-2.66%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $179.83 (-0.57%)",
+            "title": "\ud83d\udcb0 PLTR: $175.89 (-2.19%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $252.39 (1.0%)",
+            "title": "\ud83d\udcb0 AMZN: $253.28 (0.35%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -55,26 +55,26 @@
             "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo"
         },
         {
-            "title": "Whoop launched a social network where every user has a \u2018verified heartbeat\u2019",
-            "link": "https://www.theverge.com/gadgets/1032630/whoop-humans-social-network"
+            "title": "Rivian\u2019s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering",
+            "link": "https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/"
         }
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.4 - 73 km ENE of Dingxi, China",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+            "title": "\u26a0\ufe0f Mag 5.7 - 46 km ENE of Ossora, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.4 - 266 km ESE of Attu Station, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d"
+            "title": "\u26a0\ufe0f Mag 5.2 - 103 km SE of Vilyuchinsk, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 77 km ENE of Hihifo, Tonga",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m"
+            "title": "\u26a0\ufe0f Mag 5.1 - 108 km WNW of Gizo, Solomon Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 5 km ESE of Santa Catarina Roatina, Mexico",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z"
+            "title": "\u26a0\ufe0f Mag 4.9 - 236 km E of Inhambane, Mozambique",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
