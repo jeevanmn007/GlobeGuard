@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $119.22 (-3.56%)",
+            "title": "\ud83d\udcb0 NVDA: $123.28 (3.41%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $327.68 (-1.5%)",
+            "title": "\ud83d\udcb0 AAPL: $326.57 (-0.34%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $422.28 (-1.38%)",
+            "title": "\ud83d\udcb0 MSFT: $422.29 (0.0%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $177.96 (1.18%)",
+            "title": "\ud83d\udcb0 PLTR: $182.96 (2.81%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $250.87 (-0.95%)",
+            "title": "\ud83d\udcb0 AMZN: $250.29 (-0.23%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.3 - 24 km NW of Norsup, Vanuatu",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1"
+            "title": "\u26a0\ufe0f Mag 5.7 - Rat Islands, Aleutian Islands, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.3 - 52 km ENE of Ossora, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3"
+            "title": "\u26a0\ufe0f Mag 5.7 - Bonin Islands, Japan region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - South Sandwich Islands region",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw"
+            "title": "\u26a0\ufe0f Mag 5.4 - 91 km SW of El Palmarcito, Mexico",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.9 - 271 km SSW of Pagar Alam, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu"
+            "title": "\u26a0\ufe0f Mag 5.2 - southeast of Easter Island",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
