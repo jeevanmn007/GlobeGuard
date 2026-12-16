@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $123.62 (-3.07%)",
+            "title": "\ud83d\udcb0 NVDA: $119.22 (-3.56%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $332.67 (-1.77%)",
+            "title": "\ud83d\udcb0 AAPL: $327.68 (-1.5%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $428.19 (-2.66%)",
+            "title": "\ud83d\udcb0 MSFT: $422.28 (-1.38%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $175.89 (-2.19%)",
+            "title": "\ud83d\udcb0 PLTR: $177.96 (1.18%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $253.28 (0.35%)",
+            "title": "\ud83d\udcb0 AMZN: $250.87 (-0.95%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.7 - 46 km ENE of Ossora, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y"
+            "title": "\u26a0\ufe0f Mag 5.3 - 24 km NW of Norsup, Vanuatu",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 103 km SE of Vilyuchinsk, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g"
+            "title": "\u26a0\ufe0f Mag 5.3 - 52 km ENE of Ossora, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.1 - 108 km WNW of Gizo, Solomon Islands",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639"
+            "title": "\u26a0\ufe0f Mag 5.2 - South Sandwich Islands region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.9 - 236 km E of Inhambane, Mozambique",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f"
+            "title": "\u26a0\ufe0f Mag 4.9 - 271 km SSW of Pagar Alam, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
