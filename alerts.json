@@ -65,16 +65,16 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.7 - Bonin Islands, Japan region",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.4 - 91 km SW of El Palmarcito, Mexico",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.2 - southeast of Easter Island",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - south of Africa",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - 277 km SSW of Severo-Kuril\u2019sk, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
