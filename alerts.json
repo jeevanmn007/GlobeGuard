@@ -1,5 +1,5 @@
 {
-    "globalThreatLevel": 1,
+    "globalThreatLevel": 2,
     "strategicPlan": "AI systems offline. Proceed with caution.",
     "survival": [
         {
@@ -11,33 +11,33 @@
             "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/"
         },
         {
-            "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
-            "link": "https://www.businessinsider.com/grandmother-burnout-babysitting-grandkids-boundaries-2026-11"
+            "title": "Nvidia has long shunned lavish holiday parties. Now it's formalizing festivities for remote workers.",
+            "link": "https://www.businessinsider.com/nvidia-frugality-lavish-holiday-parties-remote-workers-2026-12"
         },
         {
-            "title": "UN warns hunger will deepen in the Middle East",
-            "link": "https://abcnews.com/International/wireStory/warns-hunger-deepen-middle-east-war-fuel-costs-138477712"
+            "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
+            "link": "https://www.businessinsider.com/grandmother-burnout-babysitting-grandkids-boundaries-2026-11"
         }
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $123.28 (3.41%)",
+            "title": "\ud83d\udcb0 NVDA: $135.38 (9.82%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $326.57 (-0.34%)",
+            "title": "\ud83d\udcb0 AAPL: $327.81 (0.38%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $422.29 (0.0%)",
+            "title": "\ud83d\udcb0 MSFT: $439.55 (4.09%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $182.96 (2.81%)",
+            "title": "\ud83d\udcb0 PLTR: $190.96 (4.37%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $250.29 (-0.23%)",
+            "title": "\ud83d\udcb0 AMZN: $258.42 (3.25%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -65,16 +65,16 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - southeast of Easter Island",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik"
+            "title": "\u26a0\ufe0f Mag 5.1 - 80 km N of Ruteng, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - south of Africa",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - 277 km SSW of Severo-Kuril\u2019sk, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia"
+            "title": "\u26a0\ufe0f Mag 4.9 - 55 km ENE of Ossora, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
