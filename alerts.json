@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.7 - Rat Islands, Aleutian Islands, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me"
+            "title": "\u26a0\ufe0f Mag 5.9 - 76 km SSW of Ende, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.2 - 52 km ENE of Ossora, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.2 - 59 km ENE of Ossora, Russia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.1 - 80 km N of Ruteng, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5 - south of Africa",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.9 - 55 km ENE of Ossora, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
