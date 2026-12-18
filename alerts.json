@@ -1,5 +1,5 @@
 {
-    "globalThreatLevel": 2,
+    "globalThreatLevel": 1,
     "strategicPlan": "AI systems offline. Proceed with caution.",
     "survival": [
         {
@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $137.77 (11.75%)",
+            "title": "\ud83d\udcb0 NVDA: $135.69 (-1.51%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $328.73 (0.66%)",
+            "title": "\ud83d\udcb0 AAPL: $329.68 (0.29%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $439.2 (4.0%)",
+            "title": "\ud83d\udcb0 MSFT: $447.27 (1.84%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $194.8 (6.47%)",
+            "title": "\ud83d\udcb0 PLTR: $203.18 (4.3%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $259.43 (3.65%)",
+            "title": "\ud83d\udcb0 AMZN: $261.4 (0.76%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,6 +61,10 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 7.1 - East of Hokkaido, Japan",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.9 - 76 km SSW of Ende, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
         },
@@ -71,10 +75,6 @@
         {
             "title": "\u26a0\ufe0f Mag 5.2 - 59 km ENE of Ossora, Russia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.1 - 80 km N of Ruteng, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
