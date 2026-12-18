@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $139.08 (0.95%)",
+            "title": "\ud83d\udcb0 NVDA: $141.22 (2.5%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $337.92 (2.8%)",
+            "title": "\ud83d\udcb0 AAPL: $337.76 (2.75%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $451.44 (2.79%)",
+            "title": "\ud83d\udcb0 MSFT: $452.15 (2.95%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $203.59 (4.51%)",
+            "title": "\ud83d\udcb0 PLTR: $204.26 (4.86%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $266.0 (2.53%)",
+            "title": "\ud83d\udcb0 AMZN: $264.38 (1.91%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -69,12 +69,12 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 52 km ENE of Ossora, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya"
+            "title": "\u26a0\ufe0f Mag 5.6 - 244 km N of Saipan, Northern Mariana Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 59 km ENE of Ossora, Russia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7"
+            "title": "\u26a0\ufe0f Mag 5.5 - central Mid-Atlantic Ridge",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
