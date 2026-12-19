@@ -61,10 +61,6 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 7.1 - East of Hokkaido, Japan",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.7 - 252 km SE of Masohi, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j"
         },
@@ -75,6 +71,10 @@
         {
             "title": "\u26a0\ufe0f Mag 5.5 - 56 km S of Champerico, Guatemala",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.5 - central Mid-Atlantic Ridge",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
