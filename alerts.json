@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.7 - 252 km SE of Masohi, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j"
+            "title": "\u26a0\ufe0f Mag 5.8 - 34 km ESE of Erci\u015f, Turkey",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.6 - 244 km N of Saipan, Northern Mariana Islands",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p"
+            "title": "\u26a0\ufe0f Mag 5.7 - 252 km SE of Masohi, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.5 - 56 km S of Champerico, Guatemala",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.5 - central Mid-Atlantic Ridge",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
+            "title": "\u26a0\ufe0f Mag 5.3 - 45 km SSE of Champerico, Guatemala",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
