@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $141.59 (0.26%)",
+            "title": "\ud83d\udcb0 NVDA: $141.44 (0.16%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $340.73 (0.88%)",
+            "title": "\ud83d\udcb0 AAPL: $342.01 (1.26%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $461.0 (1.96%)",
+            "title": "\ud83d\udcb0 MSFT: $458.76 (1.46%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $209.5 (2.57%)",
+            "title": "\ud83d\udcb0 PLTR: $207.04 (1.36%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $268.32 (1.49%)",
+            "title": "\ud83d\udcb0 AMZN: $269.62 (1.98%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 5.5 - 54 km W of Atka, Alaska",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.3 - 32 km ESE of Erci\u015f, Turkey",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
         },
         {
+            "title": "\u26a0\ufe0f Mag 5.1 - Izu Islands, Japan region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5 - 8 km NE of La Cocha, Argentina",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.9 - 132 km NW of Neiafu, Tonga",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.8 - 150 km NW of Puerto Villamil, Ecuador",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
