@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $141.44 (0.16%)",
+            "title": "\ud83d\udcb0 NVDA: $135.63 (-4.11%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $342.01 (1.26%)",
+            "title": "\ud83d\udcb0 AAPL: $341.87 (-0.04%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $458.76 (1.46%)",
+            "title": "\ud83d\udcb0 MSFT: $458.17 (-0.13%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $207.04 (1.36%)",
+            "title": "\ud83d\udcb0 PLTR: $205.86 (-0.57%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $269.62 (1.98%)",
+            "title": "\ud83d\udcb0 AMZN: $272.06 (0.9%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -65,16 +65,16 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.3 - 32 km ESE of Erci\u015f, Turkey",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.1 - Izu Islands, Japan region",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn"
+            "title": "\u26a0\ufe0f Mag 5.4 - 120 km S of Akureyri, Iceland",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - 111 km SW of Bandar Lampung, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.9 - 41 km WSW of Carahue, Chile",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
