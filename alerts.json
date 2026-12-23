@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $135.63 (-4.11%)",
+            "title": "\ud83d\udcb0 NVDA: $134.93 (-4.6%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $341.87 (-0.04%)",
+            "title": "\ud83d\udcb0 AAPL: $341.54 (-0.14%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $458.17 (-0.13%)",
+            "title": "\ud83d\udcb0 MSFT: $458.91 (0.03%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $205.86 (-0.57%)",
+            "title": "\ud83d\udcb0 PLTR: $205.75 (-0.62%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $272.06 (0.9%)",
+            "title": "\ud83d\udcb0 AMZN: $272.83 (1.19%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,12 +61,12 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.5 - 54 km W of Atka, Alaska",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.4 - 120 km S of Akureyri, Iceland",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.2 - 229 km SE of Hihifo, Tonga",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - 111 km SW of Bandar Lampung, Indonesia",
