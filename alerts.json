@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $135.92 (-3.9%)",
+            "title": "\ud83d\udcb0 NVDA: $139.63 (-1.28%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $342.33 (0.09%)",
+            "title": "\ud83d\udcb0 AAPL: $342.36 (0.1%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $459.14 (0.08%)",
+            "title": "\ud83d\udcb0 MSFT: $458.81 (0.01%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $206.02 (-0.49%)",
+            "title": "\ud83d\udcb0 PLTR: $207.77 (0.35%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $272.48 (1.06%)",
+            "title": "\ud83d\udcb0 AMZN: $272.47 (1.06%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.4 - 120 km S of Akureyri, Iceland",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj"
+            "title": "\u26a0\ufe0f Mag 5.3 - South Sandwich Islands region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.2 - 229 km SE of Hihifo, Tonga",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7"
+            "title": "\u26a0\ufe0f Mag 5 - Southwest Indian Ridge",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - north of Svalbard",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u"
         },
         {
-            "title": "\u26a0\ufe0f Mag 4.9 - south of the Fiji Islands",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e"
+            "title": "\u26a0\ufe0f Mag 4.9 - 71 km SSE of Copiap\u00f3, Chile",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
