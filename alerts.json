@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $140.81 (4.36%)",
+            "title": "\ud83d\udcb0 NVDA: $142.96 (1.52%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $342.43 (0.26%)",
+            "title": "\ud83d\udcb0 AAPL: $344.85 (0.71%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $460.21 (0.28%)",
+            "title": "\ud83d\udcb0 MSFT: $463.6 (0.74%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $207.83 (1.01%)",
+            "title": "\ud83d\udcb0 PLTR: $207.84 (0.01%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $273.24 (0.15%)",
+            "title": "\ud83d\udcb0 AMZN: $274.2 (0.35%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -65,16 +65,16 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z"
         },
         {
+            "title": "\u26a0\ufe0f Mag 5.3 - 76 km SSE of Pondaguitan, Philippines",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.3 - South Sandwich Islands region",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.1 - 88 km SE of Shinmachi, Japan",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.1 - 124 km S of Kokopo, Papua New Guinea",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u"
+            "title": "\u26a0\ufe0f Mag 5.2 - 78 km WSW of Tuapejat, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
