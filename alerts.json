@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $139.63 (-1.28%)",
+            "title": "\ud83d\udcb0 NVDA: $140.81 (4.36%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $342.36 (0.1%)",
+            "title": "\ud83d\udcb0 AAPL: $342.43 (0.26%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $458.81 (0.01%)",
+            "title": "\ud83d\udcb0 MSFT: $460.21 (0.28%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $207.77 (0.35%)",
+            "title": "\ud83d\udcb0 PLTR: $207.83 (1.01%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $272.47 (1.06%)",
+            "title": "\ud83d\udcb0 AMZN: $273.24 (0.15%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 5.4 - Pacific-Antarctic Ridge",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.3 - South Sandwich Islands region",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - Southwest Indian Ridge",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837"
+            "title": "\u26a0\ufe0f Mag 5.1 - 88 km SE of Shinmachi, Japan",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - north of Svalbard",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.9 - 71 km SSE of Copiap\u00f3, Chile",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
+            "title": "\u26a0\ufe0f Mag 5.1 - 124 km S of Kokopo, Papua New Guinea",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
