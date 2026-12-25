@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.3 - 76 km SSE of Pondaguitan, Philippines",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.2 - 78 km WSW of Tuapejat, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.1 - 173 km ESE of Gizo, Solomon Islands",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.1 - 130 km S of Kokopo, Papua New Guinea",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb"
+            "title": "\u26a0\ufe0f Mag 5 - South Sandwich Islands region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - Southwest Indian Ridge",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.9 - 135 km SW of Puerto Madero, Mexico",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
