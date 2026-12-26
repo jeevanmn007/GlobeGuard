@@ -43,10 +43,6 @@
     ],
     "trend": [
         {
-            "title": "Watch: Would you let Meta's AI agent run parts of your life?",
-            "link": "https://www.bbc.co.uk/news/videos/crz6qgj35yjpo"
-        },
-        {
             "title": "Trump's accounts traded Nvidia shares 44 times this year, records show",
             "link": "https://www.bbc.co.uk/news/articles/cq772vk664yvo"
         },
@@ -57,6 +53,10 @@
         {
             "title": "Rivian\u2019s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering",
             "link": "https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/"
+        },
+        {
+            "title": "Allstate points the finger at AI-driven cyberattacks for service outages",
+            "link": "https://www.businessinsider.com/allstate-insurance-ai-cyberattacks-service-tech-outages-2026-12"
         }
     ],
     "seismic": [
@@ -69,8 +69,8 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5 - South Sandwich Islands region",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw"
+            "title": "\u26a0\ufe0f Mag 5 - 77 km WNW of Diego de Almagro, Chile",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
         },
         {
             "title": "\u26a0\ufe0f Mag 4.9 - Mid-Indian Ridge",
