@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $141.83 (0.72%)",
+            "title": "\ud83d\udcb0 NVDA: $139.69 (-1.51%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $345.67 (0.95%)",
+            "title": "\ud83d\udcb0 AAPL: $343.82 (-0.54%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $466.63 (1.4%)",
+            "title": "\ud83d\udcb0 MSFT: $463.41 (-0.69%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $208.16 (0.16%)",
+            "title": "\ud83d\udcb0 PLTR: $205.6 (-1.23%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $274.21 (0.35%)",
+            "title": "\ud83d\udcb0 AMZN: $272.92 (-0.47%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.8 - 234 km WSW of Kavieng, Papua New Guinea",
+            "title": "\u26a0\ufe0f Mag 5.8 - 216 km SE of Lorengau, Papua New Guinea",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.7 - 234 km WSW of Kavieng, Papua New Guinea",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.8 - 211 km SE of Lorengau, Papua New Guinea",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
+            "title": "\u26a0\ufe0f Mag 5.6 - 295 km E of Levuka, Fiji",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.3 - 43 km NW of Fry, Greece",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.1 - 133 km SW of Merizo Village, Guam",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
