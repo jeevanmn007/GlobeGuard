@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $141.13 (-0.5%)",
+            "title": "\ud83d\udcb0 NVDA: $140.11 (-1.23%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $343.93 (0.05%)",
+            "title": "\ud83d\udcb0 AAPL: $343.4 (-0.1%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $461.4 (-0.5%)",
+            "title": "\ud83d\udcb0 MSFT: $461.84 (-0.41%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $209.04 (1.07%)",
+            "title": "\ud83d\udcb0 PLTR: $208.53 (0.83%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $273.02 (-0.37%)",
+            "title": "\ud83d\udcb0 AMZN: $273.99 (-0.02%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -65,16 +65,16 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.3 - 86 km SSW of Acajutla, El Salvador",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.1 - 61 km WSW of Ternate, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
+            "title": "\u26a0\ufe0f Mag 5 - 103 km W of Lata, Solomon Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - southern Mid-Atlantic Ridge",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.7 - Southwest Indian Ridge",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
