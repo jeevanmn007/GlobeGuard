@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $140.11 (-1.23%)",
+            "title": "\ud83d\udcb0 NVDA: $135.95 (-2.97%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $343.4 (-0.1%)",
+            "title": "\ud83d\udcb0 AAPL: $338.55 (-1.41%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $461.84 (-0.41%)",
+            "title": "\ud83d\udcb0 MSFT: $459.07 (-0.6%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $208.53 (0.83%)",
+            "title": "\ud83d\udcb0 PLTR: $209.19 (0.32%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $273.99 (-0.02%)",
+            "title": "\ud83d\udcb0 AMZN: $270.9 (-1.13%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -47,22 +47,22 @@
             "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo"
         },
         {
+            "title": "PlayStation has been training AI on your personal data for months",
+            "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        },
+        {
             "title": "Rivian\u2019s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering",
             "link": "https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/"
         },
         {
             "title": "Allstate points the finger at AI-driven cyberattacks for service outages",
             "link": "https://www.businessinsider.com/allstate-insurance-ai-cyberattacks-service-tech-outages-2026-12"
-        },
-        {
-            "title": "Number of billionaires hits record high, report says",
-            "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
         }
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.3 - 48 km E of \u2018Ohonua, Tonga",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g"
+            "title": "\u26a0\ufe0f Mag 6 - 50 km WNW of San Antonio de los Cobres, Argentina",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.1 - 88 km S of Lata, Solomon Islands",
