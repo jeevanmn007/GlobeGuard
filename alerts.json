@@ -65,16 +65,16 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g"
         },
         {
+            "title": "\u26a0\ufe0f Mag 5.1 - 13 km SSE of Aomori, Japan",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5 - 103 km W of Lata, Solomon Islands",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - southern Mid-Atlantic Ridge",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.7 - Southwest Indian Ridge",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
