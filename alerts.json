@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $135.02 (-1.2%)",
+            "title": "\ud83d\udcb0 NVDA: $134.85 (-1.33%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $336.62 (-0.99%)",
+            "title": "\ud83d\udcb0 AAPL: $337.33 (-0.78%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $456.13 (-1.31%)",
+            "title": "\ud83d\udcb0 MSFT: $457.31 (-1.05%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $209.11 (-1.79%)",
+            "title": "\ud83d\udcb0 PLTR: $210.54 (-1.12%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $268.98 (-1.05%)",
+            "title": "\ud83d\udcb0 AMZN: $270.02 (-0.67%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -65,16 +65,16 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.4 - 62 km NNE of Hihifo, Tonga",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.1 - 248 km ESE of Biak, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz"
         },
         {
-            "title": "\u26a0\ufe0f Mag 5.1 - South Indian Ocean",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey"
+            "title": "\u26a0\ufe0f Mag 4.7 - 73 km SW of Lixo\u00fari, Greece",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.7 - 23 km ESE of Flor de Cacao, Mexico",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
