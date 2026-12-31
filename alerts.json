@@ -11,33 +11,33 @@
             "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/"
         },
         {
-            "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-            "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo"
+            "title": "The Year That MAHA Crashed and Burned",
+            "link": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/"
         },
         {
-            "title": "Nvidia has long shunned lavish holiday parties. Now it's formalizing festivities for remote workers.",
-            "link": "https://www.businessinsider.com/nvidia-frugality-lavish-holiday-parties-remote-workers-2026-12"
+            "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+            "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo"
         }
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $136.67 (-2.46%)",
+            "title": "\ud83d\udcb0 NVDA: $135.02 (-1.2%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $339.98 (-1.0%)",
+            "title": "\ud83d\udcb0 AAPL: $336.62 (-0.99%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $462.17 (0.07%)",
+            "title": "\ud83d\udcb0 MSFT: $456.13 (-1.31%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $212.92 (2.11%)",
+            "title": "\ud83d\udcb0 PLTR: $209.11 (-1.79%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $271.84 (-0.78%)",
+            "title": "\ud83d\udcb0 AMZN: $268.98 (-1.05%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -65,12 +65,12 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
         },
         {
-            "title": "\u26a0\ufe0f Mag 6 - 50 km WNW of San Antonio de los Cobres, Argentina",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.4 - 62 km NNE of Hihifo, Tonga",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.1 - 248 km ESE of Biak, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz"
         },
         {
             "title": "\u26a0\ufe0f Mag 5.1 - South Indian Ocean",
