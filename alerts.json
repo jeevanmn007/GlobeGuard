@@ -61,6 +61,10 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 6 - 144 km S of Boyolangu, Indonesia",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 6 - 50 km WNW of San Antonio de los Cobres, Argentina",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
         },
@@ -71,10 +75,6 @@
         {
             "title": "\u26a0\ufe0f Mag 5.1 - South Indian Ocean",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.1 - 88 km S of Lata, Solomon Islands",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
