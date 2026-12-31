@@ -21,23 +21,23 @@
     ],
     "stock": [
         {
-            "title": "\ud83d\udcb0 NVDA: $135.95 (-2.97%)",
+            "title": "\ud83d\udcb0 NVDA: $136.67 (-2.46%)",
             "link": "https://finance.yahoo.com/quote/NVDA"
         },
         {
-            "title": "\ud83d\udcb0 AAPL: $338.55 (-1.41%)",
+            "title": "\ud83d\udcb0 AAPL: $339.98 (-1.0%)",
             "link": "https://finance.yahoo.com/quote/AAPL"
         },
         {
-            "title": "\ud83d\udcb0 MSFT: $459.07 (-0.6%)",
+            "title": "\ud83d\udcb0 MSFT: $462.17 (0.07%)",
             "link": "https://finance.yahoo.com/quote/MSFT"
         },
         {
-            "title": "\ud83d\udcb0 PLTR: $209.19 (0.32%)",
+            "title": "\ud83d\udcb0 PLTR: $212.92 (2.11%)",
             "link": "https://finance.yahoo.com/quote/PLTR"
         },
         {
-            "title": "\ud83d\udcb0 AMZN: $270.9 (-1.13%)",
+            "title": "\ud83d\udcb0 AMZN: $271.84 (-0.78%)",
             "link": "https://finance.yahoo.com/quote/AMZN"
         }
     ],
@@ -65,16 +65,16 @@
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
         },
         {
+            "title": "\u26a0\ufe0f Mag 5.4 - 62 km NNE of Hihifo, Tonga",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.1 - South Indian Ocean",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.1 - 88 km S of Lata, Solomon Islands",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5.1 - 13 km SSE of Aomori, Japan",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 5 - West Chile Rise",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
