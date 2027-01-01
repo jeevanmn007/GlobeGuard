@@ -61,8 +61,12 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 5.1 - 248 km ESE of Biak, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz"
+            "title": "\u26a0\ufe0f Mag 5.1 - Macquarie Island region",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5 - southeast of the Loyalty Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi"
         },
         {
             "title": "\u26a0\ufe0f Mag 4.8 - 92 km SSE of Lakatoro, Vanuatu",
@@ -71,10 +75,6 @@
         {
             "title": "\u26a0\ufe0f Mag 4.7 - 73 km SW of Lixo\u00fari, Greece",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.7 - 23 km ESE of Flor de Cacao, Mexico",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
