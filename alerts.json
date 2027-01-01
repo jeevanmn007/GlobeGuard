@@ -61,12 +61,12 @@
     ],
     "seismic": [
         {
-            "title": "\u26a0\ufe0f Mag 6 - 144 km S of Boyolangu, Indonesia",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
-        },
-        {
             "title": "\u26a0\ufe0f Mag 5.1 - 248 km ESE of Biak, Indonesia",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 4.8 - 92 km SSE of Lakatoro, Vanuatu",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8"
         },
         {
             "title": "\u26a0\ufe0f Mag 4.7 - 73 km SW of Lixo\u00fari, Greece",
