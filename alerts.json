@@ -61,20 +61,20 @@
     ],
     "seismic": [
         {
+            "title": "\u26a0\ufe0f Mag 5.4 - 80 km WNW of Kirakira, Solomon Islands",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn"
+        },
+        {
+            "title": "\u26a0\ufe0f Mag 5.2 - 117 km SSE of Pangai, Tonga",
+            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0"
+        },
+        {
             "title": "\u26a0\ufe0f Mag 5.1 - Macquarie Island region",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg"
         },
         {
             "title": "\u26a0\ufe0f Mag 5 - southeast of the Loyalty Islands",
             "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.8 - 92 km SSE of Lakatoro, Vanuatu",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8"
-        },
-        {
-            "title": "\u26a0\ufe0f Mag 4.6 - 257 km WNW of Houma, Tonga",
-            "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy"
         }
     ],
     "seismicSummary": "Analyzing tectonic data..."
